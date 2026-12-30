@@ -221,3 +221,11 @@ The two API paths use the local backend at `http://127.0.0.1:8000`. When sharing
 ## Stored Data
 
 Sankalp masks personal identifiers in conversation records. The backend uses SQLCipher (`sqlcipher3`, AES-256) or Fernet field-level encryption for transcripts, recording paths, and audit logs. Audio files need separate protection. Review screen recordings and exports for exposed identifiers before sharing them. Keep local databases, recordings, audit exports, and API keys out of public commits.
+## Project Developers
+
+- Yashika Shrivastava
+- Pratik Kumawat
+
+This project was collaboratively developed
+for the AU Small Finance Bank Hackathon.
+
